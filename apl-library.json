@@ -1,20 +1,20 @@
 {
-  "name": "opengeode_geosciences",
-  "package": "OpenGeode-Geosciences",
-  "version": "1.0.0",
-  "title": "مكتبة opengeode_geosciences — مكتبة opengeode_geosciences للغة APL للغة APL",
-  "description": "مكتبة opengeode_geosciences للغة APL. كلمات عربية للغة APL تلف حزمة opengeode_geosciences.",
-  "entry": "opengeode_geosciences_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "OpenGeode-Geosciences"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opengeode_geosciences"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opengeode_geosciences"
+ "name": "opengeode_geosciences",
+ "package": "OpenGeode-Geosciences",
+ "version": "1.0.0",
+ "title": "مكتبة opengeode_geosciences للغة APL",
+ "description": "مكتبة opengeode_geosciences للغة APL. كلمات عربية للغة APL تلف حزمة opengeode_geosciences.",
+ "entry": "opengeode_geosciences_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "OpenGeode-Geosciences"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opengeode_geosciences"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opengeode_geosciences"
 }
