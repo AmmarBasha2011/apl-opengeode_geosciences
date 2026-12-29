@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة opengeode_geosciences للغة APL
 
 مكتبة opengeode_geosciences للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `opengeode_geosciences`.
